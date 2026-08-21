@@ -39,7 +39,7 @@ export default function Sucesso() {
             </ul>
           </div>
 
-          <a href="https://wa.me/?text=Olá! Acabei de adquirir o Kit Expedição Starlink Mini e aceitei os termos. Gostaria de iniciar meu suporte VIP."
+          <a href="https://wa.me/5511953194227?text=Olá! Acabei de adquirir o Kit Expedição Starlink Mini e aceitei os termos. Gostaria de iniciar meu suporte VIP."
              className="inline-flex items-center justify-center w-full sm:w-auto bg-[#25D366] hover:bg-[#128C7E] text-white font-bold text-lg md:text-xl py-5 px-8 rounded-xl transition shadow-lg shadow-green-500/30 transform hover:scale-105 duration-200 relative z-10">
             💬 INICIAR MEU ATENDIMENTO VIP
           </a>
@@ -51,7 +51,7 @@ export default function Sucesso() {
       </main>
 
       <footer className="bg-slate-900 text-slate-500 py-6 px-4 text-xs text-center">
-        <p>Empresa Conectividade Moto & Aventura (Revendedor Autorizado) | Suporte: suporte@motoconectada.com.br</p>
+        <p>Empresa Conectividade Moto & Aventura (Revendedor Autorizado) | Suporte e Vendas: suporte@motoconectada.com.br | WhatsApp: (11) 95319-4227</p>
       </footer>
     </div>
   );

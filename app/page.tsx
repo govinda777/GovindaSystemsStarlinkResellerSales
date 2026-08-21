@@ -59,7 +59,7 @@ export default function Home() {
               <a href="#oferta" className="bg-[#F59E0B] hover:bg-yellow-500 text-slate-900 font-bold py-4 px-6 rounded-lg text-center transition shadow-lg shadow-yellow-500/30">
                 🛒 COMPRAR KIT COMPLETO
               </a>
-              <a href="https://wa.me/" className="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold py-4 px-6 rounded-lg text-center transition">
+              <a href="https://wa.me/5511953194227" className="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold py-4 px-6 rounded-lg text-center transition">
                 💬 FALAR COM CONSULTOR
               </a>
             </div>
@@ -255,7 +255,7 @@ export default function Home() {
       <footer className="bg-slate-900 text-slate-400 py-12 px-4 text-sm text-center border-t border-slate-800">
         <p className="font-bold text-white mb-2">Empresa Conectividade Moto & Aventura (Revendedor Autorizado)</p>
         <p>CNPJ: 00.000.000/0001-00</p>
-        <p className="mt-4">suporte@motoconectada.com.br</p>
+        <p className="mt-4">Suporte e Vendas: suporte@motoconectada.com.br | WhatsApp: (11) 95319-4227</p>
       </footer>
     </div>
   );

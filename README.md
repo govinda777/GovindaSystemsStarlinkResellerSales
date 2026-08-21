@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Starlink Mini Moto Hotsite
 
-## Getting Started
+Este é um projeto Next.js estruturado como uma Landing Page (SaaS/Subscription Starter) para a venda do **Kit Expedição Satelital para Motos (Starlink Mini)**. O hotsite é focado em alta conversão e inclui um fluxo de integração (onboarding) imediato via WhatsApp.
 
-First, run the development server:
+## 🚀 Tecnologias Utilizadas
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+*   **Framework:** [Next.js](https://nextjs.org/) (App Router)
+*   **Linguagem:** [TypeScript](https://www.typescriptlang.org/)
+*   **Estilização:** [Tailwind CSS](https://tailwindcss.com/)
+*   **Ícones:** Emojis nativos do sistema (otimização de carregamento)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📁 Estrutura do Projeto
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+O projeto segue a estrutura padrão do Next.js App Router para um modelo de produto único:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+*   `app/page.tsx`: A página principal (Landing Page). Apresenta a dor do cliente, a solução do kit (Power Bank 100W, Cabo DC Inteligente), itens inclusos, tabela de preços e o **termo de aceite obrigatório** (como revenda autorizada) antes da compra.
+*   `app/sucesso/page.tsx`: A página de pós-venda. Após o pagamento (em sua plataforma de checkout externa), o cliente é redirecionado para cá, onde encontra as instruções e o botão de "Ativação Guiada" direto para o suporte no WhatsApp.
 
-## Learn More
+## 🛠️ Como Executar o Projeto Localmente
 
-To learn more about Next.js, take a look at the following resources:
+1.  **Instale as dependências:**
+    ```bash
+    npm install
+    ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2.  **Inicie o servidor de desenvolvimento:**
+    ```bash
+    npm run dev
+    ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3.  **Acesse no navegador:**
+    Abra [http://localhost:3000](http://localhost:3000) para ver o resultado.
 
-## Deploy on Vercel
+## 📞 Suporte e Contato Configurado
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Todos os botões de ação do WhatsApp na página inicial e na página de sucesso estão configurados para direcionar para o número de suporte técnico e vendas oficial:
+*   **Telefone/WhatsApp:** (11) 95319-4227
+*   **Link Configurado:** `https://wa.me/5511953194227`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## ⚙️ Edição de Checkout
+
+O botão "GARANTIR MEU KIT" na `app/page.tsx` está atualmente configurado para simular o redirecionamento para a página `/sucesso` após o aceite dos termos.
+Na produção real, você deve substituir o link no componente `<a>` pelo link do seu checkout (Asaas, Mercado Pago, Stripe) e configurar a plataforma de pagamento para fazer o redirecionamento final (redirect URL pós-pagamento) para `https://seudominio.com.br/sucesso`.
