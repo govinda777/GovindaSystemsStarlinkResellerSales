@@ -3,6 +3,38 @@ import React, { useState } from 'react';
 
 export default function Home() {
   const [acceptedTerms, setAcceptedTerms] = useState(false);
+  const [isLoading, setIsLoading] = useState(false);
+
+  const handleCheckout = async (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    if (!acceptedTerms) {
+        alert('Por favor, aceite os termos e condições para prosseguir.');
+        return;
+    }
+
+    setIsLoading(true);
+    try {
+        const response = await fetch('/api/checkout', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ acceptedTerms }),
+        });
+
+        if (!response.ok) {
+            throw new Error('Falha ao iniciar checkout');
+        }
+
+        const data = await response.json();
+        if (data.url) {
+            window.location.href = data.url;
+        }
+    } catch (error) {
+        console.error('Error during checkout:', error);
+        alert('Ocorreu um erro ao processar seu pedido. Tente novamente.');
+    } finally {
+        setIsLoading(false);
+    }
+  };
 
   return (
     <div className="bg-slate-50 text-slate-800 font-sans">
@@ -293,16 +325,11 @@ export default function Home() {
                 </div>
 
                 <a
-                    href={acceptedTerms ? "/sucesso" : "#"}
-                    onClick={(e) => {
-                        if (!acceptedTerms) {
-                            e.preventDefault();
-                            alert('Por favor, aceite os termos e condições para prosseguir.');
-                        }
-                    }}
-                    className={`w-full font-bold text-lg py-5 px-8 rounded-xl transition flex items-center justify-center transform ${acceptedTerms ? 'bg-[#10B981] hover:bg-green-600 text-white shadow-lg shadow-green-500/30 hover:scale-105' : 'bg-slate-300 text-slate-500 cursor-not-allowed'}`}
+                    href="#"
+                    onClick={handleCheckout}
+                    className={`w-full font-bold text-lg py-5 px-8 rounded-xl transition flex items-center justify-center transform ${acceptedTerms ? 'bg-[#10B981] hover:bg-green-600 text-white shadow-lg shadow-green-500/30 hover:scale-105' : 'bg-slate-300 text-slate-500 cursor-not-allowed'} ${isLoading ? 'opacity-75 cursor-wait' : ''}`}
                 >
-                  🚀 GARANTIR MEU KIT
+                  {isLoading ? '⏳ PROCESSANDO...' : '🚀 GARANTIR MEU KIT'}
                 </a>
 
                 <div className="mt-4 flex items-center justify-center text-xs text-slate-500">
