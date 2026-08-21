@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kit Expedição Satelital para Motos - Starlink Mini</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1E3A8A', // Dark Blue
+                        secondary: '#F59E0B', // Amber/Orange CTA
+                        accent: '#10B981', // Green for success/checks
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- HEADER / BARRA DE AVISO SUPERIOR -->
+    <div class="bg-primary text-white text-sm font-medium py-2 px-4 text-center">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-6">
+            <span><i class="fa-solid fa-truck-fast mr-2"></i>Frete Grátis para todo o Brasil</span>
+            <span class="hidden sm:inline">|</span>
+            <span><i class="fa-solid fa-bolt mr-2"></i>Pronto para envio</span>
+            <span class="hidden sm:inline">|</span>
+            <span><i class="fa-solid fa-shield-halved mr-2"></i>Garantia de 12 Meses + Suporte Técnico Vitalício</span>
+        </div>
+    </div>
+
+    <!-- 1. HERO SECTION (Dobra Principal) -->
+    <header class="bg-slate-900 text-white pt-16 pb-20 px-4 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2 z-10">
+                <div class="inline-block bg-primary/30 text-blue-300 font-semibold px-3 py-1 rounded-full text-sm mb-4 border border-blue-500/30">
+                    <i class="fa-solid fa-satellite mr-2"></i>NOVIDADE EXCLUSIVA
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-4">
+                    KIT EXPEDIÇÃO SATELITAL PARA MOTOS
+                </h1>
+                <h2 class="text-xl md:text-2xl font-light text-slate-300 mb-6">
+                    Internet Via Satélite Onde Sua Moto Chegar.
+                </h2>
+                <p class="text-slate-400 mb-8 text-lg">
+                    Tenha Wi-Fi de alta velocidade em qualquer parada, mirante ou acampamento off-road. Sistema 100% autônomo: sem risco de descarregar a bateria da moto e sem adaptações elétricas perigosas.
+                </p>
+                <ul class="space-y-3 mb-10 text-slate-200">
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-check text-accent mt-1 mr-3"></i>
+                        <span><strong>Plug & Play:</strong> Desembale, ligue o cabo no Power Bank e conecte em 2 minutos.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-check text-accent mt-1 mr-3"></i>
+                        <span><strong>Autonomia Real:</strong> 3 a 5 horas de Wi-Fi contínuo longe de tomadas.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-check text-accent mt-1 mr-3"></i>
+                        <span><strong>Recarga em Trânsito:</strong> O Power Bank carrega na moto enquanto você roda.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-check text-accent mt-1 mr-3"></i>
+                        <span><strong>Segurança Total:</strong> Suporte técnico especializado na ativação, configuração e pós-venda.</span>
+                    </li>
+                </ul>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#oferta" class="bg-secondary hover:bg-yellow-500 text-slate-900 font-bold py-4 px-6 rounded-lg text-center transition shadow-lg shadow-yellow-500/30 flex items-center justify-center">
+                        <i class="fa-solid fa-cart-shopping mr-2"></i> COMPRAR KIT COMPLETO
+                    </a>
+                    <a href="https://wa.me/" class="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold py-4 px-6 rounded-lg text-center transition flex items-center justify-center">
+                        <i class="fa-brands fa-whatsapp mr-2"></i> FALAR COM CONSULTOR
+                    </a>
+                </div>
+                <div class="mt-8 flex items-center gap-4 text-sm text-slate-400">
+                    <div class="flex items-center"><i class="fa-solid fa-droplet text-blue-400 mr-2"></i>IP67 À Prova D'água</div>
+                    <div class="flex items-center"><i class="fa-solid fa-motorcycle text-slate-300 mr-2"></i>Compatível 12V</div>
+                </div>
+            </div>
+            <div class="lg:w-1/2 relative z-10 flex justify-center">
+                <!-- Placeholder for Hero Image -->
+                <div class="bg-slate-800 border border-slate-700 rounded-2xl w-full max-w-md aspect-square flex items-center justify-center shadow-2xl relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent"></div>
+                    <i class="fa-solid fa-satellite-dish text-8xl text-slate-600"></i>
+                    <p class="absolute bottom-4 text-slate-500 text-sm font-medium uppercase tracking-widest">Imagem do Produto</p>
+                </div>
+            </div>
+            <!-- Background Decorative Elements -->
+            <div class="absolute top-0 right-0 -mr-32 -mt-32 w-96 h-96 rounded-full bg-primary/20 blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 -ml-32 -mb-32 w-96 h-96 rounded-full bg-blue-900/20 blur-3xl"></div>
+        </div>
+    </header>
+
+    <!-- 2. POR QUE ESTE KIT É DIFERENTE? -->
+    <section class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">POR QUE ESTE KIT É DIFERENTE?</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Problemas -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
+                    <h3 class="text-xl font-bold text-red-600 mb-6 flex items-center border-b pb-4">
+                        <i class="fa-solid fa-xmark mr-3 text-2xl"></i> O Problema dos Métodos Comuns
+                    </h3>
+                    <ul class="space-y-6">
+                        <li class="flex">
+                            <i class="fa-solid fa-battery-empty text-red-400 mt-1 mr-4 text-xl"></i>
+                            <div>
+                                <p class="text-slate-600">Ligar direto na bateria da moto gera risco de descarregar o veículo em paradas longas.</p>
+                            </div>
+                        </li>
+                        <li class="flex">
+                            <i class="fa-solid fa-plug-circle-xmark text-red-400 mt-1 mr-4 text-xl"></i>
+                            <div>
+                                <p class="text-slate-600">Cabos genéricos causam queda de tensão e reinicializações em loop na Starlink.</p>
+                            </div>
+                        </li>
+                        <li class="flex">
+                            <i class="fa-solid fa-temperature-arrow-up text-red-400 mt-1 mr-4 text-xl"></i>
+                            <div>
+                                <p class="text-slate-600">Inversores 12V ➔ 220V são trambolhos que desperdiçam até 25% de energia como calor.</p>
+                            </div>
+                        </li>
+                        <li class="flex">
+                            <i class="fa-solid fa-circle-question text-red-400 mt-1 mr-4 text-xl"></i>
+                            <div>
+                                <p class="text-slate-600">Comprar equipamentos avulsos sem saber configurar os planos corretos de dados.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Soluções -->
+                <div class="bg-primary text-white rounded-2xl shadow-xl shadow-primary/20 p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-blue-600/30 rounded-full blur-3xl -mr-20 -mt-20"></div>
+                    <h3 class="text-xl font-bold text-accent mb-6 flex items-center border-b border-blue-800 pb-4 relative z-10">
+                        <i class="fa-solid fa-check mr-3 text-2xl"></i> A Nossa Solução Integrada
+                    </h3>
+                    <ul class="space-y-6 relative z-10">
+                        <li class="flex">
+                            <i class="fa-solid fa-battery-full text-accent mt-1 mr-4 text-xl"></i>
+                            <div>
+                                <p class="text-blue-100"><strong>Alimentação por Power Bank PD 100W:</strong> Autonomia 100% independente do motor.</p>
+                            </div>
+                        </li>
+                        <li class="flex">
+                            <i class="fa-solid fa-microchip text-accent mt-1 mr-4 text-xl"></i>
+                            <div>
+                                <p class="text-blue-100"><strong>Cabo Especial com Chip PD Integrado (18 AWG):</strong> Entrega 20V/5A estáveis sem travar.</p>
+                            </div>
+                        </li>
+                        <li class="flex">
+                            <i class="fa-solid fa-bolt-lightning text-accent mt-1 mr-4 text-xl"></i>
+                            <div>
+                                <p class="text-blue-100"><strong>Linha 100% DC direta:</strong> Máximo rendimento energético e peso mínimo no bauleto.</p>
+                            </div>
+                        </li>
+                        <li class="flex">
+                            <i class="fa-solid fa-headset text-accent mt-1 mr-4 text-xl"></i>
+                            <div>
+                                <p class="text-blue-100"><strong>Consultoria e Pós-Venda:</strong> Acompanhamos a instalação física e a ativação do plano no app.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. COMPOSIÇÃO DO KIT COMPLETO -->
+    <section class="py-20 bg-white px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-primary font-bold tracking-wider text-sm uppercase">O que você recebe na caixa</span>
+                <h2 class="text-3xl font-bold mt-2">COMPOSIÇÃO DO KIT COMPLETO</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Item 1 -->
+                <div class="border border-slate-100 p-6 rounded-2xl hover:shadow-lg transition bg-slate-50">
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-lg flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-satellite-dish"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Antena Starlink Mini Oficial</h3>
+                    <ul class="text-slate-600 space-y-2 text-sm list-disc pl-5 marker:text-primary">
+                        <li>Placa de matriz em fase eletrônica ultra-compacta (apenas 1,1 kg).</li>
+                        <li>Roteador Wi-Fi 5 de banda dupla integrado no próprio chassi.</li>
+                        <li>Proteção IP67 contra poeira e tempestades severas.</li>
+                    </ul>
+                </div>
+                <!-- Item 2 -->
+                <div class="border border-slate-100 p-6 rounded-2xl hover:shadow-lg transition bg-slate-50">
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-lg flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-car-battery"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Power Bank Inteligente 20.000+ mAh</h3>
+                    <ul class="text-slate-600 space-y-2 text-sm list-disc pl-5 marker:text-primary">
+                        <li>Bateria portátil de lítio com saída nativa USB-C Power Delivery (100W PD).</li>
+                        <li>Fornece a potência de inicialização (pico de 60W+) e consumo constante de ~20W.</li>
+                    </ul>
+                </div>
+                <!-- Item 3 -->
+                <div class="border border-slate-100 p-6 rounded-2xl hover:shadow-lg transition bg-slate-50">
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-lg flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-plug"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Cabo Blindado USB-C para Barrel DC</h3>
+                    <ul class="text-slate-600 space-y-2 text-sm list-disc pl-5 marker:text-primary">
+                        <li>Cabo de 2m / 18 AWG.</li>
+                        <li>Chip sink inteligente que força a negociação da linha em 20V cravados.</li>
+                        <li>Vedação com o-ring à prova d'água no plugue da antena.</li>
+                    </ul>
+                </div>
+                <!-- Item 4 -->
+                <div class="border border-slate-100 p-6 rounded-2xl hover:shadow-lg transition bg-slate-50">
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-lg flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-charging-station"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Kit de Recarga Veicular Turbo 100W</h3>
+                    <ul class="text-slate-600 space-y-2 text-sm list-disc pl-5 marker:text-primary">
+                        <li>Carregador veicular ultrarrápido para repor a carga enquanto pilota.</li>
+                        <li>Chicote e tomada estanque com fusível de proteção para a moto.</li>
+                    </ul>
+                </div>
+                <!-- Item 5 -->
+                <div class="border border-slate-100 p-6 rounded-2xl hover:shadow-lg transition bg-slate-50 md:col-span-2 lg:col-span-1">
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-lg flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-suitcase"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Estojo / Case de Transporte</h3>
+                    <ul class="text-slate-600 space-y-2 text-sm list-disc pl-5 marker:text-primary">
+                        <li>Proteção reforçada e acolchoada para a face da antena.</li>
+                        <li>Evita danos por vibrações no bauleto ou alforje.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. COMO FUNCIONA NA ESTRADA (Passo a Passo) -->
+    <section class="py-20 bg-slate-50 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-16">COMO FUNCIONA NA ESTRADA</h2>
+
+            <div class="relative">
+                <!-- Line connecting steps (visible on md+) -->
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-blue-200 -translate-y-1/2 z-0"></div>
+
+                <div class="grid md:grid-cols-3 gap-12 relative z-10">
+                    <!-- Passo 1 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 text-center relative">
+                        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto -mt-16 mb-6 shadow-lg shadow-primary/30 border-4 border-slate-50">1</div>
+                        <h3 class="text-xl font-bold mb-4">RODANDO</h3>
+                        <p class="text-slate-600">Power Bank recarregando na tomada 12V da moto enquanto você viaja.</p>
+                        <div class="mt-6 text-primary text-3xl opacity-20"><i class="fa-solid fa-motorcycle"></i></div>
+                    </div>
+
+                    <!-- Passo 2 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 text-center relative">
+                        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto -mt-16 mb-6 shadow-lg shadow-primary/30 border-4 border-slate-50">2</div>
+                        <h3 class="text-xl font-bold mb-4">PAROU A MOTO</h3>
+                        <p class="text-slate-600">Antena sai do bauleto e apoia no banco, baú ou chão com o suporte rápido.</p>
+                        <div class="mt-6 text-primary text-3xl opacity-20"><i class="fa-solid fa-box-open"></i></div>
+                    </div>
+
+                    <!-- Passo 3 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 text-center relative border-b-4 border-b-accent">
+                        <div class="w-16 h-16 bg-accent text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto -mt-16 mb-6 shadow-lg shadow-accent/30 border-4 border-slate-50">3</div>
+                        <h3 class="text-xl font-bold mb-4">CONECTOU</h3>
+                        <p class="text-slate-600">Conexão rápida com satélites e Wi-Fi liberado para até 128 aparelhos.</p>
+                        <div class="mt-6 text-accent text-3xl opacity-20"><i class="fa-solid fa-wifi"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. TABELA DE PLANOS DE ASSINATURA -->
+    <section class="py-20 bg-white px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-8">PLANOS DE ASSINATURA STARLINK</h2>
+
+            <div class="bg-blue-50 border border-blue-100 rounded-xl p-6 flex items-start gap-4 mb-8">
+                <i class="fa-regular fa-lightbulb text-secondary text-2xl mt-1"></i>
+                <p class="text-slate-700 font-medium">A assinatura é feita diretamente pelo aplicativo Starlink. Nós auxiliamos você na escolha e configuração.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-6">
+                <!-- Plano 1 -->
+                <div class="border border-slate-200 rounded-2xl p-8 hover:border-primary transition">
+                    <h3 class="text-xl font-bold mb-2">Plano Viagem (Roam 50 GB)</h3>
+                    <p class="text-slate-500 text-sm mb-6 pb-6 border-b border-slate-100">Ideal para viagens periódicas, navegação, chamadas de vídeo e trabalho.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start text-slate-700">
+                            <i class="fa-solid fa-check text-accent mt-1 mr-2 text-sm"></i> Permite pausar as mensalidades nos meses em que não for viajar.
+                        </li>
+                        <li class="flex items-start text-slate-700">
+                            <i class="fa-solid fa-check text-accent mt-1 mr-2 text-sm"></i> Uso estacionário.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Plano 2 -->
+                <div class="border border-slate-200 rounded-2xl p-8 hover:border-primary transition">
+                    <h3 class="text-xl font-bold mb-2">Plano Viagem Ilimitado</h3>
+                    <p class="text-slate-500 text-sm mb-6 pb-6 border-b border-slate-100">Para quem vive na estrada ou trabalha full-time remotamente.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start text-slate-700">
+                            <i class="fa-solid fa-check text-accent mt-1 mr-2 text-sm"></i> Dados ilimitados.
+                        </li>
+                        <li class="flex items-start text-slate-700">
+                            <i class="fa-solid fa-check text-accent mt-1 mr-2 text-sm"></i> Perfeito para envio massivo de arquivos e streaming pesado.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. O DIFERENCIAL: SUPORTE TÉCNICO & PÓS-VENDA VIP -->
+    <section class="py-20 bg-slate-900 text-white px-4">
+        <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2">
+                <span class="text-secondary font-bold tracking-wider text-sm uppercase">O Diferencial</span>
+                <h2 class="text-3xl font-bold mt-2 mb-6">SUPORTE TÉCNICO & PÓS-VENDA VIP</h2>
+                <p class="text-slate-400 text-lg mb-10">Não vendemos apenas peças soltas; entregamos o sistema funcionando na sua mão.</p>
+
+                <div class="space-y-8">
+                    <div class="flex">
+                        <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center shrink-0 mr-6 text-xl">
+                            <i class="fa-brands fa-whatsapp text-green-400"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold mb-1">Ativação Guiada via WhatsApp</h4>
+                            <p class="text-slate-400 text-sm leading-relaxed">Ajudamos você passo a passo a cadastrar o equipamento, configurar o Wi-Fi e ativar o plano sem dor de cabeça.</p>
+                        </div>
+                    </div>
+                    <div class="flex">
+                        <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center shrink-0 mr-6 text-xl">
+                            <i class="fa-solid fa-screwdriver-wrench text-blue-400"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold mb-1">Consultoria de Instalação Elétrica</h4>
+                            <p class="text-slate-400 text-sm leading-relaxed">Suporte remoto para você ou seu mecânico instalarem a tomada 12V e chicote de recarga com total segurança na moto.</p>
+                        </div>
+                    </div>
+                    <div class="flex">
+                        <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center shrink-0 mr-6 text-xl">
+                            <i class="fa-solid fa-handshake-angle text-secondary"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold mb-1">Suporte Pós-Venda em Rota</h4>
+                            <p class="text-slate-400 text-sm leading-relaxed">Dúvidas técnicas ou problemas de alinhamento com satélites durante a viagem? Nosso time responde rápido.</p>
+                        </div>
+                    </div>
+                    <div class="flex">
+                        <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center shrink-0 mr-6 text-xl">
+                            <i class="fa-solid fa-shield-halved text-accent"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold mb-1">Garantia Nacional</h4>
+                            <p class="text-slate-400 text-sm leading-relaxed">12 meses de garantia contra defeitos de fabricação em todos os componentes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:w-1/2">
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl relative overflow-hidden backdrop-blur-sm">
+                    <div class="absolute -right-10 -top-10 w-40 h-40 bg-secondary/20 rounded-full blur-2xl"></div>
+                    <img src="https://placehold.co/600x400/1e293b/cbd5e1?text=Suporte+Técnico+VIP" alt="Suporte" class="w-full h-auto rounded-xl shadow-2xl">
+                    <div class="mt-6 flex items-center justify-center gap-2 text-sm font-medium text-slate-300">
+                        <i class="fa-solid fa-star text-secondary"></i>
+                        <i class="fa-solid fa-star text-secondary"></i>
+                        <i class="fa-solid fa-star text-secondary"></i>
+                        <i class="fa-solid fa-star text-secondary"></i>
+                        <i class="fa-solid fa-star text-secondary"></i>
+                        <span class="ml-2">Atendimento 5 Estrelas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. OFERTA & PREÇOS -->
+    <section id="oferta" class="py-24 bg-slate-50 px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+                <div class="bg-primary text-white text-center py-6">
+                    <h2 class="text-2xl font-bold">KIT COMPLETO EXPEDIÇÃO STARLINK MOTO</h2>
+                    <p class="text-blue-200 mt-1">(Hardware + Energia + Proteção + Consultoria VIP)</p>
+                </div>
+
+                <div class="p-8 md:p-12 flex flex-col md:flex-row gap-8 items-center">
+                    <div class="md:w-1/2 w-full">
+                        <ul class="space-y-4">
+                            <li class="flex items-center"><i class="fa-solid fa-check text-accent mr-3"></i> Antena Starlink Mini Homologada</li>
+                            <li class="flex items-center"><i class="fa-solid fa-check text-accent mr-3"></i> Power Bank PD 100W (Alta Densidade)</li>
+                            <li class="flex items-center"><i class="fa-solid fa-check text-accent mr-3"></i> Cabo 20V PD com Chip Sink Inteligente</li>
+                            <li class="flex items-center"><i class="fa-solid fa-check text-accent mr-3"></i> Kit Recarga Veicular + Tomada Estanque</li>
+                            <li class="flex items-center"><i class="fa-solid fa-check text-accent mr-3"></i> Case de Transporte Rígida/Acolchoada</li>
+                            <li class="flex items-start mt-4 p-4 bg-yellow-50 rounded-lg border border-yellow-100">
+                                <i class="fa-solid fa-gift text-secondary mt-1 mr-3 text-lg"></i>
+                                <div>
+                                    <strong class="text-slate-800 block">BÔNUS:</strong>
+                                    <span class="text-sm text-slate-600">Acompanhamento técnico individual de ativação e pós-venda.</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="md:w-1/2 w-full text-center border-t md:border-t-0 md:border-l border-slate-200 pt-8 md:pt-0 md:pl-8">
+                        <p class="text-slate-500 line-through text-lg mb-1">De R$ 3.890,00 por:</p>
+                        <div class="text-5xl font-bold text-slate-900 mb-2">12x <span class="text-3xl">de</span> R$ 269,90</div>
+                        <p class="text-slate-500 mb-6">sem juros</p>
+
+                        <div class="bg-green-50 text-green-700 py-3 rounded-lg mb-8 border border-green-100">
+                            <strong>ou R$ 2.890,00 à vista no Pix</strong>
+                            <div class="text-sm font-medium">(Economia de R$ 1.000)</div>
+                        </div>
+
+                        <button class="w-full bg-accent hover:bg-green-600 text-white font-bold text-lg py-5 px-8 rounded-xl transition shadow-lg shadow-green-500/30 flex items-center justify-center transform hover:scale-105 duration-200">
+                            <i class="fa-solid fa-rocket mr-3"></i> GARANTIR MEU KIT
+                        </button>
+
+                        <div class="mt-4 flex items-center justify-center text-xs text-slate-500">
+                            <i class="fa-solid fa-lock mr-2 text-slate-400"></i> Checkout Seguro | Criptografia de Ponta
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. PERGUNTAS FREQUENTES (FAQ Técnico) -->
+    <section class="py-20 bg-white px-4 border-t border-slate-100">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">PERGUNTAS FREQUENTES</h2>
+
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <details class="group bg-slate-50 border border-slate-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-6 text-lg hover:bg-slate-100 transition">
+                        <span>1. A Starlink Mini vai descarregar a bateria da minha moto?</span>
+                        <span class="transition group-open:rotate-180">
+                            <i class="fa-solid fa-chevron-down text-slate-400"></i>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 text-slate-600 border-t border-slate-200 mt-0">
+                        <p class="pt-4">Não. Nosso kit foi desenvolvido justamente para operar de forma desacoplada do motor. A antena consome energia apenas do Power Bank dedicado durante as suas paradas. A moto só trabalha para recarregar o Power Bank enquanto o motor estiver em funcionamento.</p>
+                    </div>
+                </details>
+
+                <!-- FAQ 2 -->
+                <details class="group bg-slate-50 border border-slate-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-6 text-lg hover:bg-slate-100 transition">
+                        <span>2. Posso usar a internet com a moto em movimento?</span>
+                        <span class="transition group-open:rotate-180">
+                            <i class="fa-solid fa-chevron-down text-slate-400"></i>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 text-slate-600 border-t border-slate-200 mt-0">
+                        <p class="pt-4">O kit padrão e o plano econômico (Roam 50 GB) são homologados para uso estacionário (ao parar a moto). Caso deseje usar em movimento, será necessário suporte fixo no bauleto e contratação de pacote com dados móveis em trânsito.</p>
+                    </div>
+                </details>
+
+                <!-- FAQ 3 -->
+                <details class="group bg-slate-50 border border-slate-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-6 text-lg hover:bg-slate-100 transition">
+                        <span>3. O que acontece se pegar chuva?</span>
+                        <span class="transition group-open:rotate-180">
+                            <i class="fa-solid fa-chevron-down text-slate-400"></i>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 text-slate-600 border-t border-slate-200 mt-0">
+                        <p class="pt-4">A Starlink Mini e o conector do nosso cabo contam com classificação IP67, resistindo perfeitamente a chuva e poeira durante o acampamento ou uso externo.</p>
+                    </div>
+                </details>
+
+                <!-- FAQ 4 -->
+                <details class="group bg-slate-50 border border-slate-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-6 text-lg hover:bg-slate-100 transition">
+                        <span>4. Posso pausar o plano quando não estiver viajando?</span>
+                        <span class="transition group-open:rotate-180">
+                            <i class="fa-solid fa-chevron-down text-slate-400"></i>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 text-slate-600 border-t border-slate-200 mt-0">
+                        <p class="pt-4">Sim! O plano Starlink Roam permite que você congele a assinatura mensal com apenas um clique no app nos meses em que a moto ficar na garagem, sem multas ou taxas de cancelamento.</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 py-12 px-4 text-sm text-center border-t border-slate-800">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-left">
+                <p class="font-bold text-white mb-2">Empresa Conectividade Moto & Aventura</p>
+                <p>CNPJ: 00.000.000/0001-00</p>
+            </div>
+
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-white transition">Termos de Uso</a>
+                <span>|</span>
+                <a href="#" class="hover:text-white transition">Políticas de Privacidade</a>
+                <span>|</span>
+                <a href="#" class="hover:text-white transition">Política de Reembolso</a>
+            </div>
+
+            <div class="text-right">
+                <p class="mb-1"><i class="fa-solid fa-envelope mr-2"></i> suporte@motoconectada.com.br</p>
+                <p><i class="fa-brands fa-whatsapp mr-2"></i> WhatsApp: (XX) 99999-9999</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
