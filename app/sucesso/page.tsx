@@ -22,15 +22,15 @@ export default function Sucesso() {
             Pagamento Aprovado!
           </h2>
           <p className="text-lg text-slate-600 mb-8 relative z-10">
-            Obrigado por adquirir o Kit Expedição Starlink Mini. Seu pedido foi confirmado e nossa equipe já está preparando o envio.
+            Obrigado por confiar no nosso trabalho. Seu Kit Expedição Starlink Mini está confirmado e nossa equipe de expedição já está preparando o envio com todo o cuidado.
           </p>
 
           <div className="bg-blue-50 border border-blue-100 rounded-2xl p-6 text-left mb-10 relative z-10">
             <h3 className="font-bold text-[#1E3A8A] mb-3 flex items-center">
-              <span className="text-[#F59E0B] mr-2">🔔</span> Próximo Passo: Ativação Guiada
+              <span className="text-[#F59E0B] mr-2">🔔</span> Próximo Passo: Fale com o Thiago
             </h3>
             <p className="text-slate-700 mb-4 text-sm leading-relaxed">
-              Para garantir que seu kit chegue pronto para uso e que você tenha a melhor experiência na estrada, precisamos iniciar o seu <strong>Atendimento VIP de Pós-Venda</strong> agora mesmo.
+              Lembra do <strong>Thiago, seu Consultor Especialista?</strong> Ele já está te esperando no WhatsApp para iniciar o seu <strong>Atendimento VIP</strong> e garantir que a sua experiência seja impecável.
             </p>
             <ul className="space-y-2 text-sm text-slate-600 mb-6">
               <li className="flex items-start"><span className="text-[#10B981] mt-1 mr-2 text-xs">●</span> Confirmação do endereço de entrega.</li>

@@ -1,6 +1,5 @@
 "use client";
 import React, { useState } from 'react';
-import Image from 'next/image';
 
 export default function Home() {
   const [acceptedTerms, setAcceptedTerms] = useState(false);
@@ -31,11 +30,12 @@ export default function Home() {
             <h2 className="text-xl md:text-2xl font-light text-slate-300 mb-6">
               Internet Via Satélite Onde Sua Moto Chegar.
             </h2>
-            <div className="bg-yellow-500/10 border border-yellow-500/30 text-yellow-300 px-4 py-3 rounded-lg mb-6 text-sm">
-              <strong>Importante:</strong> Somos <strong>revendedores autorizados</strong>. Nós fornecemos o hardware e prestamos todo o suporte técnico necessário para a sua jornada. A contratação da internet (mensalidade) é feita diretamente pelo app oficial da Starlink, com nosso total apoio.
+            <div className="bg-[#10B981]/10 border border-[#10B981]/30 text-[#10B981] px-4 py-4 rounded-lg mb-6 text-base shadow-lg shadow-[#10B981]/5">
+              <strong className="block mb-1 text-lg">🎖️ Revenda Autorizada Especializada</strong>
+              Esqueça a dor de cabeça de comprar equipamentos avulsos sem saber configurar. Nós montamos o kit definitivo para a sua moto, entregamos pronto para uso e garantimos <strong>pré-venda consultivo e pós-venda VIP</strong>. A contratação do plano de internet é feita por você no app da Starlink, mas nossa equipe pega na sua mão do início ao fim.
             </div>
-            <p className="text-slate-400 mb-8 text-lg">
-              Tenha Wi-Fi de alta velocidade em qualquer parada, mirante ou acampamento off-road. Sistema 100% autônomo: sem risco de descarregar a bateria da moto e sem adaptações elétricas perigosas.
+            <p className="text-slate-300 mb-8 text-lg font-medium">
+              Conquiste a liberdade absoluta. Tenha Wi-Fi de alta velocidade em qualquer parada, mirante ou acampamento off-road. Sistema 100% autônomo e empoderado: sem risco para a bateria da sua moto e sem gambiarras elétricas.
             </p>
             <ul className="space-y-3 mb-10 text-slate-200">
               <li className="flex items-start">
@@ -79,6 +79,26 @@ export default function Home() {
           </div>
         </div>
       </header>
+
+      {/* 1.5. VÍDEO DO KIT EM AÇÃO */}
+      <section className="py-16 bg-slate-100 px-4">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-3xl font-bold mb-6 text-slate-800">Veja a Liberdade em Ação</h2>
+          <p className="text-lg text-slate-600 mb-8">Não acredite apenas em palavras. Assista ao nosso Kit Expedição em funcionamento real no meio do nada.</p>
+          <div className="bg-slate-900 border-4 border-slate-200 rounded-2xl w-full aspect-video flex items-center justify-center shadow-2xl relative overflow-hidden group">
+            <img
+                src="https://placehold.co/1280x720/1e293b/cbd5e1?text=Thumbnail+do+Vídeo:+Moto+no+Mirante"
+                alt="Vídeo do Kit Starlink Mini em ação na moto"
+                className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition duration-500"
+            />
+            <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+                <div className="w-20 h-20 bg-[#F59E0B] rounded-full flex items-center justify-center text-white text-3xl shadow-xl shadow-yellow-500/50 pl-2">
+                    ▶
+                </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* 2. POR QUE ESTE KIT É DIFERENTE? */}
       <section className="py-20 px-4">
@@ -126,6 +146,33 @@ export default function Home() {
               </ul>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* 2.5. O SEU CONSULTOR PESSOAL */}
+      <section className="py-20 bg-slate-900 text-white px-4">
+        <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div className="md:w-1/3 flex justify-center relative">
+                <div className="absolute inset-0 bg-[#10B981]/20 rounded-full blur-3xl transform scale-150"></div>
+                <img
+                    src="https://placehold.co/400x400/0f172a/cbd5e1?text=Foto+do+Consultor+Thiago"
+                    alt="Consultor Especialista Starlink"
+                    className="w-64 h-64 rounded-full border-4 border-[#10B981] shadow-2xl relative z-10 object-cover"
+                />
+            </div>
+            <div className="md:w-2/3 text-center md:text-left relative z-10">
+                <span className="text-[#F59E0B] font-bold tracking-wider text-sm uppercase">Pessoas reais cuidando de você</span>
+                <h2 className="text-3xl font-bold mt-2 mb-4">Conheça seu Consultor Especialista</h2>
+                <p className="text-slate-300 text-lg mb-6 leading-relaxed">
+                    "Aqui você não fala com robôs. Sou o Thiago, motociclista apaixonado e seu consultor Starlink dedicado. Minha missão não é só te vender uma caixa, é garantir o seu <strong>empoderamento digital na estrada</strong>.
+                </p>
+                <p className="text-slate-300 text-lg mb-8 leading-relaxed">
+                    Desde tirar aquela dúvida boba sobre a voltagem da moto antes da compra, até te ajudar a alinhar a antena no meio da Amazônia num domingo de chuva. Você ganha o meu WhatsApp pessoal. <strong>Estamos juntos nessa expedição.</strong>"
+                </p>
+                <a href="https://wa.me/5511953194227" className="inline-flex items-center justify-center bg-[#25D366] hover:bg-[#128C7E] text-white font-bold py-3 px-6 rounded-lg transition shadow-lg shadow-green-500/20">
+                    <span className="text-xl mr-2">💬</span> Chamar o Thiago no WhatsApp agora
+                </a>
+            </div>
         </div>
       </section>
 
@@ -178,8 +225,24 @@ export default function Home() {
         </div>
       </section>
 
+      {/* 6.5 GALERIA DE AVENTURAS */}
+      <section className="py-16 bg-slate-50 px-4 border-b border-slate-200">
+          <div className="max-w-6xl mx-auto">
+              <div className="text-center mb-12">
+                  <h2 className="text-3xl font-bold text-slate-800">Liberdade Registrada</h2>
+                  <p className="text-slate-600 mt-2">Nossos clientes desbravando o Brasil com o Kit Expedição.</p>
+              </div>
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                  <img src="https://placehold.co/600x600/1e293b/cbd5e1?text=Moto+na+Trilha" alt="Cliente 1" className="rounded-xl shadow-md hover:scale-105 transition duration-300 w-full object-cover aspect-square"/>
+                  <img src="https://placehold.co/600x600/1e293b/cbd5e1?text=Acampamento+com+Antena" alt="Cliente 2" className="rounded-xl shadow-md hover:scale-105 transition duration-300 w-full object-cover aspect-square"/>
+                  <img src="https://placehold.co/600x600/1e293b/cbd5e1?text=Trabalhando+Remoto" alt="Cliente 3" className="rounded-xl shadow-md hover:scale-105 transition duration-300 w-full object-cover aspect-square"/>
+                  <img src="https://placehold.co/600x600/1e293b/cbd5e1?text=Grupo+de+Motos" alt="Cliente 4" className="rounded-xl shadow-md hover:scale-105 transition duration-300 w-full object-cover aspect-square"/>
+              </div>
+          </div>
+      </section>
+
       {/* 7. OFERTA & PREÇOS (With Checkbox) */}
-      <section id="oferta" className="py-24 bg-slate-50 px-4">
+      <section id="oferta" className="py-24 bg-white px-4">
         <div className="max-w-4xl mx-auto">
           <div className="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
             <div className="bg-[#1E3A8A] text-white text-center py-6">
